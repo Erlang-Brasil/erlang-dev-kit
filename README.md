@@ -4,6 +4,8 @@ A Visual Studio Code extension for Erlang. Install it, open a `rebar3` project, 
 completion, build tasks, debugging, a test runner and a live Observer, without installing or
 configuring anything by hand.
 
+<img width="1833" height="980" alt="image" src="https://github.com/user-attachments/assets/dc8ebcaa-350d-4469-a3e6-e366afee9684" />
+
 ## Features
 
 - **Doctor**: checks whether Erlang/OTP, rebar3 and the ELP language server are available, offers
