@@ -1,0 +1,488 @@
+{
+  "name": "erlang-dev-kit",
+  "displayName": "Erlang Dev Kit",
+  "description": "Create, build, run, test and debug Erlang projects without installing or configuring anything by hand.",
+  "version": "0.0.1",
+  "publisher": "erlang-dev-kit",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Areias-Technology/erlang-dev-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Areias-Technology/erlang-dev-kit/issues"
+  },
+  "homepage": "https://github.com/Areias-Technology/erlang-dev-kit#readme",
+  "type": "module",
+  "extensionKind": [
+    "workspace"
+  ],
+  "engines": {
+    "vscode": "^1.91.0",
+    "node": ">=20"
+  },
+  "categories": [
+    "Programming Languages",
+    "Debuggers",
+    "Linters",
+    "Formatters",
+    "Testing"
+  ],
+  "activationEvents": [
+    "workspaceContains:**/rebar.config"
+  ],
+  "main": "./dist/extension.cjs",
+  "l10n": "./l10n",
+  "contributes": {
+    "languages": [
+      {
+        "id": "erlang",
+        "aliases": [
+          "Erlang",
+          "erlang"
+        ],
+        "extensions": [
+          ".erl",
+          ".hrl",
+          ".escript",
+          ".app.src",
+          ".xrl",
+          ".yrl"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "erlangDevKit",
+          "title": "Erlang",
+          "icon": "resources/activity-bar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "erlangDevKit": [
+        {
+          "type": "webview",
+          "id": "erlangDevKit.sidebar",
+          "name": "Erlang Dev Kit"
+        },
+        {
+          "type": "webview",
+          "id": "erlangDevKit.depsView",
+          "name": "%erlangDevKit.depsView.name%"
+        }
+      ]
+    },
+    "walkthroughs": [
+      {
+        "id": "erlangDevKit.gettingStarted",
+        "title": "%erlangDevKit.walkthrough.title%",
+        "description": "%erlangDevKit.walkthrough.description%",
+        "steps": [
+          {
+            "id": "checkToolchain",
+            "title": "%erlangDevKit.walkthrough.checkToolchain.title%",
+            "description": "%erlangDevKit.walkthrough.checkToolchain.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            },
+            "completionEvents": [
+              "onCommand:erlangDevKit.toolchain.runDoctor"
+            ]
+          },
+          {
+            "id": "createProject",
+            "title": "%erlangDevKit.walkthrough.createProject.title%",
+            "description": "%erlangDevKit.walkthrough.createProject.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            },
+            "completionEvents": [
+              "onCommand:erlangDevKit.project.new"
+            ]
+          },
+          {
+            "id": "compile",
+            "title": "%erlangDevKit.walkthrough.compile.title%",
+            "description": "%erlangDevKit.walkthrough.compile.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            },
+            "completionEvents": [
+              "onCommand:erlangDevKit.rebar.compile"
+            ]
+          },
+          {
+            "id": "runShell",
+            "title": "%erlangDevKit.walkthrough.runShell.title%",
+            "description": "%erlangDevKit.walkthrough.runShell.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            },
+            "completionEvents": [
+              "onCommand:erlangDevKit.shell.open"
+            ]
+          },
+          {
+            "id": "debug",
+            "title": "%erlangDevKit.walkthrough.debug.title%",
+            "description": "%erlangDevKit.walkthrough.debug.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            }
+          },
+          {
+            "id": "observer",
+            "title": "%erlangDevKit.walkthrough.observer.title%",
+            "description": "%erlangDevKit.walkthrough.observer.description%",
+            "media": {
+              "image": "resources/activity-bar-icon.svg",
+              "altText": "Erlang Dev Kit"
+            },
+            "completionEvents": [
+              "onCommand:erlangDevKit.observer.open"
+            ]
+          }
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "erlangDevKit.toolchain.runDoctor",
+        "title": "%erlangDevKit.toolchain.runDoctor.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.project.new",
+        "title": "%erlangDevKit.project.new.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.project.addApp",
+        "title": "%erlangDevKit.project.addApp.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.shell.open",
+        "title": "%erlangDevKit.shell.open.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.rebar.compile",
+        "title": "%erlangDevKit.rebar.compile.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.elp.install",
+        "title": "%erlangDevKit.elp.install.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.edb.install",
+        "title": "%erlangDevKit.edb.install.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.deps.add",
+        "title": "%erlangDevKit.deps.add.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.deps.remove",
+        "title": "%erlangDevKit.deps.remove.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.observer.open",
+        "title": "%erlangDevKit.observer.open.title%",
+        "category": "Erlang"
+      },
+      {
+        "command": "erlangDevKit.release.run",
+        "title": "%erlangDevKit.release.run.title%",
+        "category": "Erlang"
+      }
+    ],
+    "breakpoints": [
+      {
+        "language": "erlang"
+      }
+    ],
+    "debuggers": [
+      {
+        "type": "erlang-edb",
+        "label": "Erlang (edb)",
+        "languages": [
+          "erlang"
+        ],
+        "configurationAttributes": {
+          "launch": {
+            "required": [
+              "runInTerminal",
+              "config"
+            ],
+            "properties": {
+              "runInTerminal": {
+                "type": "object",
+                "markdownDescription": "%erlangDevKit.debug.runInTerminal.description%",
+                "required": [
+                  "cwd",
+                  "args"
+                ],
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "integrated",
+                      "external"
+                    ]
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "cwd": {
+                    "type": "string"
+                  },
+                  "args": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "env": {
+                    "type": "object"
+                  },
+                  "argsCanBeInterpretedByShell": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "run": {
+                "type": "object",
+                "markdownDescription": "%erlangDevKit.debug.run.description%",
+                "required": [
+                  "cwd",
+                  "args"
+                ],
+                "properties": {
+                  "cwd": {
+                    "type": "string"
+                  },
+                  "args": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "env": {
+                    "type": "object"
+                  }
+                }
+              },
+              "config": {
+                "type": "object",
+                "required": [
+                  "nameDomain"
+                ],
+                "properties": {
+                  "nameDomain": {
+                    "type": "string",
+                    "enum": [
+                      "shortnames",
+                      "longnames"
+                    ]
+                  },
+                  "nodeInitCodeInEnvVar": {
+                    "type": "string"
+                  },
+                  "stripSourcePrefix": {
+                    "type": "string"
+                  },
+                  "timeout": {
+                    "type": "number"
+                  }
+                }
+              }
+            }
+          },
+          "attach": {
+            "required": [
+              "config"
+            ],
+            "properties": {
+              "config": {
+                "type": "object",
+                "required": [
+                  "node",
+                  "cwd"
+                ],
+                "properties": {
+                  "node": {
+                    "type": "string"
+                  },
+                  "cookie": {
+                    "type": "string"
+                  },
+                  "cwd": {
+                    "type": "string"
+                  },
+                  "stripSourcePrefix": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "taskDefinitions": [
+      {
+        "type": "erlangDevKit.rebar3",
+        "required": [
+          "task"
+        ],
+        "properties": {
+          "task": {
+            "type": "string",
+            "description": "The rebar3 task to run, e.g. compile, eunit, ct, dialyzer, release"
+          },
+          "args": {
+            "type": "array",
+            "description": "Full argument list passed to rebar3, overriding the default for 'task'"
+          }
+        }
+      }
+    ],
+    "problemMatchers": [
+      {
+        "name": "rebar3-compile",
+        "owner": "erlang",
+        "source": "rebar3",
+        "fileLocation": [
+          "relative",
+          "${workspaceFolder}"
+        ],
+        "pattern": [
+          {
+            "regexp": "^\\s*┌─\\s*(.+):$",
+            "file": 1
+          },
+          {
+            "regexp": "^\\s*│\\s*$"
+          },
+          {
+            "regexp": "^\\s*(\\d+)\\s*│.*$",
+            "line": 1
+          },
+          {
+            "regexp": "^\\s*│\\s*╰──\\s*(?:(Warning):\\s*)?(.*)$",
+            "severity": 1,
+            "message": 2
+          }
+        ]
+      },
+      {
+        "name": "rebar3-dialyzer",
+        "owner": "erlang",
+        "source": "dialyzer",
+        "severity": "warning",
+        "fileLocation": [
+          "relative",
+          "${workspaceFolder}"
+        ],
+        "pattern": [
+          {
+            "regexp": "^(\\S.*\\.erl)$",
+            "file": 1
+          },
+          {
+            "regexp": "^Line (\\d+) Column (\\d+): (.*)$",
+            "line": 1,
+            "column": 2,
+            "message": 3,
+            "loop": true
+          }
+        ]
+      }
+    ],
+    "configurationDefaults": {
+      "[erlang]": {
+        "editor.formatOnSave": true
+      }
+    },
+    "configuration": {
+      "title": "Erlang Dev Kit",
+      "properties": {
+        "erlangDevKit.toolchain.erlPath": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "%erlangDevKit.toolchain.erlPath.description%"
+        },
+        "erlangDevKit.toolchain.rebar3Path": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "%erlangDevKit.toolchain.rebar3Path.description%"
+        },
+        "erlangDevKit.toolchain.elpPath": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "%erlangDevKit.toolchain.elpPath.description%"
+        },
+        "erlangDevKit.toolchain.erlfmtPath": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "%erlangDevKit.toolchain.erlfmtPath.description%"
+        },
+        "erlangDevKit.toolchain.edbPath": {
+          "type": "string",
+          "default": "",
+          "markdownDescription": "%erlangDevKit.toolchain.edbPath.description%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.js",
+    "watch": "node esbuild.js --watch",
+    "lint": "eslint . && prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:integration": "node ./dist-test/test/integration/runTests.js",
+    "pretest:integration": "npm run build && tsc -p test/integration/tsconfig.json && node -e \"require('fs').writeFileSync('dist-test/package.json', JSON.stringify({ type: 'commonjs' }))\"",
+    "vscode:prepublish": "npm run build",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.90.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vscode/test-electron": "^3.1.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "glob": "^15.0.0",
+    "mocha": "^12.0.3",
+    "prettier": "^3.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@vscode/vsce-sign@2.1.1": true
+  },
+  "dependencies": {
+    "vscode-languageclient": "^12.0.0"
+  }
+}

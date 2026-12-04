@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-tsc/
+dist-test/
+*.vsix
+.vscode-test/
+resources/bin/
+*.log
+erl_crash.dump
+rebar3.crashdump
+/rebar.lock
+/test-project/
+/test/fixtures/hello_app/test_app/
+
+/AGENTS.md
+/CLAUDE.md
+/.claude/

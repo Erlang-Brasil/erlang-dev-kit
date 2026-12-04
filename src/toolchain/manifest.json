@@ -1,0 +1,130 @@
+{
+  "edb": {
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "platforms": ["linux", "darwin"],
+        "url": "https://github.com/WhatsApp/edb/releases/download/1.0.0/edb-1.0.0.tar.gz",
+        "sha256": "0aaad6dcd8b3401df24d7a8f792741366f70c9aa8c01f936e5b42e9a53c4813e",
+        "size": 857414
+      }
+    ]
+  },
+  "elp": {
+    "version": "2026-11-30",
+    "artifacts": [
+      {
+        "platform": "linux",
+        "arch": "arm64",
+        "otpMajor": "27",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-aarch64-unknown-linux-gnu-otp-27.3.tar.gz",
+        "sha256": "db251567f81d85b53fcd6811385040cf071ea1693dd9ad0f4f86370e4dd5d01f",
+        "size": 39283437
+      },
+      {
+        "platform": "linux",
+        "arch": "arm64",
+        "otpMajor": "28",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-aarch64-unknown-linux-gnu-otp-28.5.tar.gz",
+        "sha256": "f7dbf333daccc011f88383ca6578456de892b2056222b310c103c3e617e58f26",
+        "size": 39281424
+      },
+      {
+        "platform": "linux",
+        "arch": "arm64",
+        "otpMajor": "29",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-aarch64-unknown-linux-gnu-otp-29.1.tar.gz",
+        "sha256": "3623b275ffecc4e8c4a1b17e61a9789a45d3887d14aab3117c45ba578a729faa",
+        "size": 39281967
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "otpMajor": "27",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-x86_64-unknown-linux-gnu-otp-27.3.tar.gz",
+        "sha256": "10b9d523e49033f7ac8e4c4a66c9d1043679175544900b75a9957ddd8324d3c6",
+        "size": 41989166
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "otpMajor": "28",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-x86_64-unknown-linux-gnu-otp-28.5.tar.gz",
+        "sha256": "5c8cd6f55bab1163b9642afc8cd4d46cab663bacae1e9ad701293633ffcc21f3",
+        "size": 41986887
+      },
+      {
+        "platform": "linux",
+        "arch": "x64",
+        "otpMajor": "29",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-linux-x86_64-unknown-linux-gnu-otp-29.1.tar.gz",
+        "sha256": "f3acf1a9992d086af6ba5d07713b96d78f3385a3029d9ffbfc98dca1fc354f83",
+        "size": 41989526
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "otpMajor": "27",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-macos-aarch64-apple-darwin-otp-27.3.tar.gz",
+        "sha256": "b11d35eb67fbfde1e9ee8e99ed403b27aeb215517142b5faf47fcf88511e8b1d",
+        "size": 17934346
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "otpMajor": "28",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-macos-aarch64-apple-darwin-otp-28.5.tar.gz",
+        "sha256": "7e5793dfabcb46a9de51a9c8530d9ad7ad286f9bb4da6c33b75b241a6b822791",
+        "size": 17932553
+      },
+      {
+        "platform": "darwin",
+        "arch": "arm64",
+        "otpMajor": "29",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-macos-aarch64-apple-darwin-otp-29.1.tar.gz",
+        "sha256": "7268e6b270326bbd62d219ad7c0e513fccec485e4e8a032316615a3dd779cdd4",
+        "size": 17936914
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "otpMajor": "27",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-macos-x86_64-apple-darwin-otp-27.3.tar.gz",
+        "sha256": "33503e951d488eb38d3bd7a8e488e7272be6c1b9a34ebde9aad410238fe73971",
+        "size": 18752240
+      },
+      {
+        "platform": "darwin",
+        "arch": "x64",
+        "otpMajor": "29",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-macos-x86_64-apple-darwin-otp-29.1.tar.gz",
+        "sha256": "71af32c8c27b451b54a60590816faeef72c3140ebdc7415c10ab43ca45b4eeac",
+        "size": 18751104
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "otpMajor": "27",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-windows-x86_64-pc-windows-msvc-otp-27.3.tar.gz",
+        "sha256": "f1b3cbaf13046cadf122434133d60f5728b6d132e0d2b6c96f68b396ad2c1f09",
+        "size": 18211401
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "otpMajor": "28",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-windows-x86_64-pc-windows-msvc-otp-28.5.tar.gz",
+        "sha256": "99942645f579c333f9281781922522061c77f86b5aad7ac588bcaf4f870ce77b",
+        "size": 18212262
+      },
+      {
+        "platform": "win32",
+        "arch": "x64",
+        "otpMajor": "29",
+        "url": "https://github.com/WhatsApp/erlang-language-platform/releases/download/2026-11-30/elp-windows-x86_64-pc-windows-msvc-otp-29.1.tar.gz",
+        "sha256": "ae06870496f0771347d496add16744a803653ba42363dc96ed6798465c3711f4",
+        "size": 18209741
+      }
+    ]
+  }
+}

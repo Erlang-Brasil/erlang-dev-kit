@@ -1,0 +1,14 @@
+{application, hello_app, [
+    {description, "A minimal rebar3 app fixture used to launch the extension in a dev host"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {mod, {hello_app_app, []}},
+    {applications, [
+        kernel,
+        stdlib
+    ]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]},
+    {links, []}
+]}.

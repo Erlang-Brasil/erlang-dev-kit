@@ -1,0 +1,6 @@
+dist/
+dist-tsc/
+dist-test/
+node_modules/
+test/fixtures/
+*.md
