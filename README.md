@@ -103,8 +103,7 @@ This project is under active development. A few things aren't there yet:
 
 ## Contributing
 
-Issues and pull requests are welcome at
-[github.com/Areias-Technology/erlang-dev-kit](https://github.com/Areias-Technology/erlang-dev-kit).
+Issues and pull requests are welcome :)
 
 ## License
 
